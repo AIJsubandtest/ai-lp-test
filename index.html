@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>生成AIランディングページ</title>
+  <style>
+    body{margin:0;font-family:sans-serif;background:#eff6ff;color:#0f172a}
+    .wrap{max-width:980px;margin:0 auto;padding:24px}
+    .card{background:#fff;border:1px solid #bfdbfe;border-radius:16px;padding:24px;margin-bottom:16px}
+    h1,h2{color:#1d4ed8;margin:0 0 12px}
+    .btn{display:inline-block;background:#2563EB;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:bold}
+    .grid{display:grid;gap:12px}
+    .g3{grid-template-columns:repeat(3,1fr)}
+    .g2{grid-template-columns:repeat(2,1fr)}
+    @media(max-width:800px){.g3,.g2{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <h1>AIを味方に、30代の仕事をもっとしなやかに。</h1>
+      <p>忙しい毎日でも続けられる、実務直結の生成AI活用プログラム。</p>
+      <a class="btn" href="#cta">無料カウンセリングを予約する</a>
+    </section>
+
+    <section class="card">
+      <h2>こんなお悩み、ありませんか？</h2>
+      <div class="grid g3">
+        <div class="card">何から始めればいいか分からない</div>
+        <div class="card">プロンプトの再現性がない</div>
+        <div class="card">学習コストが不安</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>サービス紹介</h2>
+      <div class="grid g3">
+        <div class="card"><b>AI活用診断</b><p>業務に合う導入ロードマップを設計</p></div>
+        <div class="card"><b>実務プロンプト伴走</b><p>日常業務で使えるテンプレを構築</p></div>
+        <div class="card"><b>チーム浸透ワークショップ</b><p>社内運用まで定着化</p></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>お客様の声</h2>
+      <div class="grid g2">
+        <div class="card">資料作成が週6時間短縮（34歳・マーケ）</div>
+        <div class="card">導入ハードルが一気に低下（38歳・人事）</div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>料金表</h2>
+      <div class="grid g3">
+        <div class="card"><b>Starter</b><p>¥29,800</p></div>
+        <div class="card" style="border-color:#2563EB;background:#eff6ff"><b>Growth</b><p>¥79,800</p></div>
+        <div class="card"><b>Team</b><p>¥198,000</p></div>
+      </div>
+    </section>
+
+    <section id="cta" class="card" style="text-align:center">
+      <h2>まずは30分、あなたに合うAI活用法を</h2>
+      <a class="btn" href="#">今すぐ無料相談を申し込む</a>
+    </section>
+  </main>
+</body>
+</html>
